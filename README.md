@@ -1,4 +1,9 @@
-## 3 Tier Application Deployment on EKS
+# Application Deployment on EKS
+
+## Architecture
+Kubernetes Architecture  
+
+[Architecture](assets/app-deployment-on-eks.png)
 
 #### AWS CLI Installation
 ```
