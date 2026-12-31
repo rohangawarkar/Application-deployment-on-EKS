@@ -3,7 +3,7 @@
 ## Architecture
 Kubernetes Architecture  
 
-[Architecture](assets/app-deployment-on-eks.png)
+![Architecture](assets/app-deployment-on-eks.png)
 
 #### AWS CLI Installation
 ```
